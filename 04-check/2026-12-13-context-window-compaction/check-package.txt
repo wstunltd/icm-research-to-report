@@ -1,0 +1,7 @@
+OK   01-intake/2026-12-13-context-window-compaction/brief.md
+OK   02-research/2026-12-13-context-window-compaction/sources.md
+OK   03-draft/2026-12-13-context-window-compaction/report.md
+OK   04-check/2026-12-13-context-window-compaction/checklist.md
+OK   04-check/2026-12-13-context-window-compaction/contradiction-check.md
+OK   02-research/2026-12-13-context-window-compaction/ contains source files
+PACKAGE COMPLETE: 2026-12-13-context-window-compaction
