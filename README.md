@@ -88,4 +88,4 @@ This is a public repo, and suggestions are welcome. Open a GitHub Issue describi
 
 ## License
 
-Copyright 2026 WSTUNLTD / Juan K Wilson Jr.. Licensed under the Apache License, Version 2.0. See [LICENSE](LICENSE). Anyone who reuses this work must keep the copyright and attribution notices, pass along the license, and say what they changed.
+Copyright 2026 WSTUNLTD / Juan K Wilson Jr. Licensed under the Apache License, Version 2.0. See [LICENSE](LICENSE). Anyone who reuses this work must keep the copyright and attribution notices, pass along the license, and say what they changed.
